@@ -1,3 +1,5 @@
+Adım ve Soyadım: Can Efe Nergiz          Numaram: 260444061
+
 Sunucu ve client olan bir toplama kodu
 ilk başta server.py'ı başlatıp sonrasında client.py'ı başlatmanız gerekir
 eğer client.py bağlanamadı derse server.py'ı kontrol edin yeniden başlatın
